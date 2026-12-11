@@ -1,8 +1,8 @@
 {
- "updated_utc": "2026-10-08T01:29:34+00:00",
+ "updated_utc": "2026-12-11T21:56:10+00:00",
  "model": "gemini_flash",
  "model_id": "gemini-3.8-flash",
- "calls": 4,
+ "calls": 2,
  "cache_hits": 0,
  "cache_misses": 0,
  "client_failures": 0,
